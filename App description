@@ -1,0 +1,20 @@
+NEXUS Freelance OS is a high-performance workspace dashboard tailored for freelancers, independent consultants, and solo agency operators. Built with a modern glassmorphic interface, it combines client relationship management, financial tracking, project delivery, and deep work productivity tools into a unified operating system.
+Key Features & Modules
+Dashboard Command Center
+Revenue Visualization: Displays real-time financial overviews, monthly targets, and liquid revenue breakdowns.
+Quick Focus Launcher: Lets you immediately dive into high-priority tasks with focus tracking.
+Project Management (Projects)
+Tracks active deliverables, progress bars, milestones, deadlines, budget values, and tags (e.g., UX/UI, Dev, Branding).
+Classifies tasks into actionable statuses (In Progress, Review, Pending, Completed).
+Client CRM (Clients)
+Centralized directory for managing client contact details, company profiles, active status, lifetime contract value, and associated project counts.
+Financial Management (Finance)
+Full invoice management suite for monitoring Paid, Pending, and Overdue billing.
+Includes an interactive invoice builder modal (CreateInvoiceModal) to quickly draft and edit client invoices.
+AI Assistant (AIChat)
+Powered by Google's Gemini API (@google/genai), this assistant aids in drafting client proposals, writing follow-up emails, calculating project estimates, and answering freelance business queries.
+Special Productivity Tools
+Omni-Command Palette (⌘K / Ctrl+K)
+Keyboard-first navigation overlay (OmniCommand) allowing you to jump between tabs, search clients, and execute quick actions without leaving the keyboard.
+Deep Flow HUD (Focus Mode)
+Distraction-free full-screen overlay (DeepFlowHUD) equipped with a dedicated task timer, ambient progress visuals, and single-task focusing to maintain uninterrupted flow state.
